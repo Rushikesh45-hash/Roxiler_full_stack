@@ -1,0 +1,15 @@
+{
+  "name": "roxiler_assessment",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run dev for backend and npm run start for frontend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "origin https://github.com/Rushikesh45-hash/Roxiler_full_stack.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
