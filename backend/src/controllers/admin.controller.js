@@ -47,7 +47,7 @@ export const createStoreByAdmin = async (req, res) => {
     const { name, email, address, ownerId } = req.body;
 
     if (!name || !email || !address || !ownerId) {
-      return res.status(400).json({ message: "All fields are required" });
+      return res.status(400).json({ message: "All fields are required, this is emportant" });
     }
 
     const owner = await User.findByPk(ownerId);
