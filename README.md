@@ -7,3 +7,5 @@ The Normal User can register and login into the system. After login, the user ca
 The Store Owner can login and access a dashboard where they can view their store details, the average rating of their store, and a list of users who submitted ratings for their store.
 
 The project uses JWT authentication for secure access and role-based authorization middleware to restrict routes depending on the user role. Passwords are securely stored using bcrypt hashing.
+
+This is the Roxiler Assignment
